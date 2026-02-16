@@ -1,0 +1,5 @@
+# Planning artifacts (not for public repo)
+.plan/
+
+# OS files
+.DS_Store
